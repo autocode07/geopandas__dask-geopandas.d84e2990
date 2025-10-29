@@ -1,0 +1,24 @@
+name: test
+channels:
+  - conda-forge
+dependencies:
+  # required dependencies
+  - python=3.9
+  - numpy=1.23
+  - dask=2022.06.0
+  - distributed=2022.06.0
+  - geopandas=0.12
+  - pandas=1.5.3
+  - shapely=2.0
+  - pyproj=3.4
+  - packaging
+  # test dependencies
+  - pytest
+  - pytest-cov
+  - hilbertcurve
+  - pygeohash
+  # optional dependencies
+  - pyarrow
+  - pip
+  - pip:
+      - pymorton

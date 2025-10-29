@@ -1,0 +1,10 @@
+geopandas>=0.10
+numpydoc==1.1.0
+sphinx-book-theme
+myst-nb
+myst-parser
+sphinx_copybutton
+sphinx
+matplotlib
+# temporarily add this until that is included with dask itself
+dask-expr

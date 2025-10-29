@@ -1,0 +1,6 @@
+[run]
+omit =
+    dask_geopandas/tests/*.py
+    */_version.py
+source =
+    dask_geopandas
