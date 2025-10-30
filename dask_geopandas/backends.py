@@ -47,9 +47,8 @@ def make_meta_shapely_geometry(x, index=None):
 
 @make_array_nonempty.register(GeometryDtype)
 def _(dtype):
-    return from_shapely(
-        [shapely.geometry.LineString([(i, i), (i, i + 1)]) for i in range(2)]
-    )
+    """TODO: Implement this function"""
+    return from_shapely([shapely.geometry.Point(0, 0)], crs=dtype.crs)
 
 
 @make_scalar.register(GeometryDtype.type)
